@@ -2,9 +2,9 @@
   <!-- Banner Ondulado nas cores do site (Vermelho vibrante #dc2626 -> #991b1b) -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:991b1b,50:dc2626,100:ef4444&height=200&section=header&text=Mayckon%20Duarte&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DESENVOLVEDOR%20FULL%20STACK&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
-  <!-- Sua foto de perfil puxada do repositório/site (ajuste o caminho se a pasta assets estiver na raiz) -->
+  <!-- Foto oficial do portfólio -->
   <a href="https://mayckondev.vercel.app" target="_blank">
-    <img src="https://github.com/duartexwz/duartexwz/raw/main/perfil-site.jpg" width="130" height="130" alt="Mayckon Duarte" style="border-radius: 50%;" />
+    <img src="https://mayckondev.vercel.app/assets/perfil-site-CD1XGdyT.jpg" width="140" height="140" alt="Mayckon Duarte" />
   </a>
 
   <h3>Modernidade por fora, eficiência por dentro 🚀</h3>
@@ -12,20 +12,21 @@
     Foco na experiência do usuário, sistemas seguros e performance — transformando processos manuais em sistemas que rodam sozinhos.
   </p>
 
-  <!-- Badges combinando com a paleta Vermelho (#dc2626), Escuro (#18181b) e Branco -->
+  <!-- Links principais e Contato no padrão visual do site (Vermelho #dc2626 & Grafite #18181b) -->
   <p>
     <a href="https://mayckondev.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Portfólio-mayckondev.vercel.app-dc2626?style=for-the-badge&logo=vercel&logoColor=white" />
+      <img src="https://img.shields.io/badge/Portfólio_Oficial-mayckondev.vercel.app-dc2626?style=for-the-badge&logo=vercel&logoColor=white" />
     </a>
-    <img src="https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=dc2626" />
-    <img src="https://img.shields.io/badge/FastAPI-18181b?style=for-the-badge&logo=fastapi&logoColor=dc2626" />
-    <img src="https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=dc2626" />
-    <img src="https://img.shields.io/badge/Node.js-18181b?style=for-the-badge&logo=nodedotjs&logoColor=dc2626" />
-    <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=for-the-badge&logo=postgresql&logoColor=dc2626" />
+    <a href="https://www.linkedin.com/in/mayckon-dev/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-Mayckon_Duarte-18181b?style=for-the-badge&logo=linkedin&logoColor=dc2626" />
+    </a>
+    <a href="mailto:mayckonkennedy877@gmail.com">
+      <img src="https://img.shields.io/badge/E--mail-Contato-18181b?style=for-the-badge&logo=gmail&logoColor=dc2626" />
+    </a>
   </p>
 </div>
 
-
+---
 
 ### 💻 Sobre Mim
 
@@ -35,24 +36,27 @@ Desenvolvedor **Backend & Full-Stack em formação**, focado em criar aplicaçõ
 - 🚀 Experiência com **Python (FastAPI)**, **Node.js (Express)**, **TypeScript** e **Docker**.
 - 🧩 Integrações com **Mercado Pago**, **Cloudflare R2**, **Web Push (VAPID)** e serviços de e-mail.
 - 🎓 Estudante de **Engenharia de Software**.
-- 🧪 Prática de testes automatizados (pytest, Jest) e deploy com Docker/Vercel.
+- 🧪 Prática de testes automatizados (`pytest`, `Jest`) e deploy com Docker/Vercel.
 
 ---
 
 ### 🛠️ Tecnologias & Ferramentas
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mercado_Pago-009EE3?style=for-the-badge&logo=mercadopago&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/FastAPI-18181b?style=for-the-badge&logo=fastapi&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/Node.js-18181b?style=for-the-badge&logo=nodedotjs&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/CSS3-18181b?style=for-the-badge&logo=css3&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=for-the-badge&logo=postgresql&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/Docker-dc2626?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-18181b?style=for-the-badge&logo=nginx&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/Vercel-18181b?style=for-the-badge&logo=vercel&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/Mercado_Pago-dc2626?style=for-the-badge&logo=mercadopago&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare_R2-18181b?style=for-the-badge&logo=cloudflare&logoColor=dc2626" />
+  <img src="https://img.shields.io/badge/Git-18181b?style=for-the-badge&logo=git&logoColor=dc2626" />
 </div>
 
 ---
@@ -62,8 +66,8 @@ Desenvolvedor **Backend & Full-Stack em formação**, focado em criar aplicaçõ
 #### 💅 [Ana Clara Nails — Sistema de Agendamento Online](https://github.com/duartexwz/anaclara-nails)
 Sistema completo de agendamento para nail designer: catálogo de modelos, reserva de horário com pagamento do **sinal (50%) via Mercado Pago**, painel administrativo (agenda, clientes, mensagens, equipe) e notificações (Web Push + e-mail).
 
-- **Stack:** React 19 + TanStack Start/Router · FastAPI + PostgreSQL (asyncpg) · Docker/Nginx · Vercel
-- **Destaques:** Checkout Bricks (Pix/cartão), webhook com validação HMAC-SHA256, upload de fotos no Cloudflare R2, 243 testes pytest (sem banco)
+- **Stack:** React 19 + TanStack Start/Router · FastAPI + PostgreSQL (`asyncpg`) · Docker/Nginx · Vercel
+- **Destaques:** Checkout Bricks (Pix/cartão), webhook com validação HMAC-SHA256, upload de fotos no Cloudflare R2, 243 testes `pytest` (sem banco)
 - **Rotas:** cliente (`/catalogo`, `/agendamento`, `/meus-agendamentos`) e admin (`/admin/*`)
 
 #### 📅 [Sistema de Reservas Institucionais — COFFITO](https://github.com/CoffitoProjects/agendamento-coffito)
@@ -85,13 +89,13 @@ Plataforma de e-commerce completa com catálogo, carrinho, pedidos, pagamento vi
 - **Destaques:** push notifications (VAPID), upload de imagens, recuperação de senha por e-mail, frete e rastreio integrados
 
 #### 🌐 [Landing Page + Painel Admin — mayckon.dev](https://github.com/duartexwz/landingpage)
-Landing page dark de alta conversão para serviços (APIs, Landing Pages, Web Apps e Automações), com formulário de orçamento e painel administrativo para edição de conteúdo.
+Landing page de alta conversão para serviços (APIs, Landing Pages, Web Apps e Automações), com formulário de orçamento e painel administrativo para edição de conteúdo.
 
 - **Stack:** React 18 + Vite · FastAPI + PostgreSQL · Vercel (front estático + função Python)
-- **Destaques:** uploads no Cloudflare R2/Vercel Blob, cache de borda, 7 tabelas com migrations idempotentes, testes pytest
+- **Destaques:** uploads no Cloudflare R2/Vercel Blob, cache de borda, 7 tabelas com migrations idempotentes, testes `pytest`
 
 #### 👨‍💻 [Portfólio Pessoal 2.0](https://github.com/duartexwz/portifolio-2.0)
-Portfólio pessoal com animações (GSAP + ScrollTrigger, particles.js), carrossel de projetos com detalhes expansíveis e formulário de orçamento via WhatsApp.
+Portfólio pessoal com animações (GSAP + ScrollTrigger, `particles.js`), carrossel de projetos com detalhes expansíveis e formulário de orçamento via WhatsApp.
 
 - **Stack:** HTML5/CSS3/JS (ES Modules) · Nginx (Alpine) · Docker
 - **Destaques:** tema escuro, layout responsivo, otimizado para deploy em container
@@ -102,12 +106,16 @@ Repositório de estudos e exercícios de desenvolvimento web (JavaScript, DOM, e
 - **Stack:** HTML/CSS/JavaScript
 
 ---
+
 ### 📫 Contato
 
-- **GitHub:** [@duartexwz](https://github.com/duartexwz)
+- **Site Oficial:** [mayckondev.vercel.app](https://mayckondev.vercel.app)
+- **LinkedIn:** [Mayckon Kennedy Santos Carvalho Duarte](https://www.linkedin.com/in/mayckon-dev/)
 - **E-mail:** mayckonkennedy877@gmail.com
-- **Linkedin** [@Mayckon Kennedy Santos Carvalho Duarte](https://www.linkedin.com/in/mayckon-dev/)
-- **Site Oficial:** [Mayckon Dev](https://mayckondev.vercel.app)
+- **GitHub:** [@duartexwz](https://github.com/duartexwz)
+
 ---
 
-> Sempre aberto a aprender, colaborar e construir sistemas cada vez mais completos. 🚀
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:991b1b,50:dc2626,100:ef4444&height=110&section=footer&text=Sempre%20aberto%20a%20aprender,%20colaborar%20e%20construir%20sistemas%20completos%20🚀&fontSize=15&fontColor=ffffff&fontAlignY=65" width="100%" />
+</div>
