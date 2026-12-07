@@ -82,7 +82,7 @@ Repositório de estudos e exercícios de desenvolvimento web (JavaScript, DOM, e
 - **GitHub:** [@duartexwz](https://github.com/duartexwz)
 - **E-mail:** mayckonkennedy877@gmail.com
 - **Linkedin** [@Mayckon Kennedy Santos Carvalho Duarte](https://www.linkedin.com/in/mayckon-dev/)
-
+- **Site Oficial:** [Mayckon Dev](https://mayckondev.vercel.app)
 ---
 
 > Sempre aberto a aprender, colaborar e construir sistemas cada vez mais completos. 🚀
