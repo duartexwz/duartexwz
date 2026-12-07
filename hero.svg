@@ -1,24 +1,41 @@
-<svg width="900" height="330" viewBox="0 0 900 330" fill="none" xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)">
-<rect x="2" y="2" width="896" height="326" rx="18" fill="#f5f5f5" stroke="#e4e4e7" stroke-width="2" />
-<path d="M2 20C2 10.0589 10.0589 2 20 2H880C889.941 2 898 10.0589 898 20V64H2V20Z" fill="#ffffff" />
+<svg width="900" height="350" viewBox="0 0 900 350" fill="none" xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)">
+<defs>
+<linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="350" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#ffffff" />
+<stop offset="55%" stop-color="#f5f5f5" />
+<stop offset="100%" stop-color="#f0f0f2" />
+</linearGradient>
+<pattern id="dot-grid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.1" fill="#d4d4d8" />
+</pattern>
+<radialGradient id="red-glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0%" stop-color="#dc2626" stop-opacity="0.16" />
+<stop offset="100%" stop-color="#dc2626" stop-opacity="0" />
+</radialGradient>
+</defs>
+<rect x="2" y="2" width="896" height="346" rx="20" fill="url(#bg-grad)" stroke="#e4e4e7" stroke-width="2" />
+<rect x="2" y="64" width="896" height="284" rx="18" fill="url(#dot-grid)" opacity="0.65" />
+<circle cx="745" cy="205" r="145" fill="url(#red-glow)" />
+<path d="M2 22C2 10.9543 10.9543 2 22 2H878C889.046 2 898 10.9543 898 22V64H2V22Z" fill="#ffffff" />
 <line x1="2" y1="64" x2="898" y2="64" stroke="#e4e4e7" stroke-width="1.5" />
-​<rect x="36" y="15" width="36" height="36" rx="9" fill="#dc2626" />
-<text x="54" y="38" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15">MD</text>
-​<text x="84" y="32" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15">Mayckon Duarte</text>
-<text x="84" y="48" fill="#71717a" font-family="Arial, Helvetica, sans-serif" font-size="11.5">Desenvolvedor Full-Stack</text>
-​<rect x="708" y="19" width="156" height="28" rx="14" fill="#fef2f2" stroke="#fecaca" stroke-width="1" />
-<circle cx="723" cy="33" r="4" fill="#dc2626" />
-<text x="734" y="37" fill="#dc2626" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="11">Aberto a projetos</text>
-​<text x="40" y="106" fill="#dc2626" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="12" letter-spacing="1.8">DESENVOLVEDOR FULL STACK</text>
-​<text x="40" y="142" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="26">Modernidade por fora, eficiência por dentro:</text>
-<text x="40" y="174" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="26">A evolução que o seu negócio precisa.</text>
-​<text x="40" y="208" fill="#52525b" font-family="Arial, Helvetica, sans-serif" font-size="14">Foco na experiência do usuário, sistemas seguros e performance —</text>
-<text x="40" y="228" fill="#52525b" font-family="Arial, Helvetica, sans-serif" font-size="14">a tecnologia certa para transformar processos manuais em sistemas que rodam sozinhos.</text>
-​<rect x="40" y="256" width="215" height="42" rx="21" fill="#dc2626" />
-<text x="147" y="282" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14">Acessar Portfólio →</text>
-​<rect x="270" y="256" width="165" height="42" rx="21" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.5" />
-<text x="352" y="282" text-anchor="middle" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14">Fale comigo</text>
-​<circle cx="760" cy="195" r="88" fill="#e5e5e5" />
-<rect x="682" y="117" width="156" height="156" rx="42" transform="rotate(-14 760 195)" fill="#dc2626" />
-<text x="760" y="208" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44"><MD/></text>
+<rect x="36" y="14" width="36" height="36" rx="9" fill="#dc2626" />
+<text x="54" y="37" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15">MD</text>
+<text x="84" y="31" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15">Mayckon Duarte</text>
+<text x="84" y="47" fill="#71717a" font-family="Arial, Helvetica, sans-serif" font-size="11.5">Desenvolvedor Full-Stack</text>
+<rect x="708" y="18" width="156" height="28" rx="14" fill="#fef2f2" stroke="#fecaca" stroke-width="1" />
+<circle cx="723" cy="32" r="4" fill="#dc2626" />
+<text x="734" y="36" fill="#dc2626" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="11">Aberto a projetos</text>
+<text x="40" y="108" fill="#dc2626" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="12" letter-spacing="1.8">DESENVOLVEDOR FULL STACK</text>
+<text x="40" y="145" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="26">Modernidade por fora, eficiência por dentro:</text>
+<text x="40" y="177" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="26">A evolução que o seu negócio precisa.</text>
+<text x="40" y="212" fill="#52525b" font-family="Arial, Helvetica, sans-serif" font-size="14">Foco na experiência do usuário, sistemas seguros e performance —</text>
+<text x="40" y="232" fill="#52525b" font-family="Arial, Helvetica, sans-serif" font-size="14">a tecnologia certa para transformar processos manuais em sistemas que rodam sozinhos.</text>
+<rect x="40" y="264" width="215" height="44" rx="22" fill="#dc2626" />
+<text x="147" y="291" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14">Acessar Portfólio →</text>
+<rect x="270" y="264" width="165" height="44" rx="22" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.5" />
+<text x="352" y="291" text-anchor="middle" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14">Fale comigo</text>
+<circle cx="755" cy="205" r="94" fill="#e5e5e5" />
+<rect x="674" y="124" width="162" height="162" rx="44" transform="rotate(-14 755 205)" fill="#dc2626" />
+<circle cx="755" cy="205" r="76" fill="#18181b" />
+<text x="755" y="215" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="32"><MD/></text>
 </svg>
