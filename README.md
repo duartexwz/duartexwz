@@ -1,18 +1,8 @@
 <div align="center">
-  <!-- Banner Ondulado nas cores do site (Vermelho vibrante #dc2626 -> #991b1b) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:991b1b,50:dc2626,100:ef4444&height=200&section=header&text=Mayckon%20Duarte&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DESENVOLVEDOR%20FULL%20STACK&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
-
-  <!-- Foto oficial do portfólio -->
   <a href="https://mayckondev.vercel.app" target="_blank">
-    <img src="https://mayckondev.vercel.app/assets/perfil-site-CD1XGdyT.jpg" width="140" height="140" alt="Mayckon Duarte" />
+    <img src="./hero.svg" width="100%" alt="Mayckon Duarte - Desenvolvedor Full-Stack" />
   </a>
 
-  <h3>Modernidade por fora, eficiência por dentro 🚀</h3>
-  <p>
-    Foco na experiência do usuário, sistemas seguros e performance — transformando processos manuais em sistemas que rodam sozinhos.
-  </p>
-
-  <!-- Links principais e Contato no padrão visual do site (Vermelho #dc2626 & Grafite #18181b) -->
   <p>
     <a href="https://mayckondev.vercel.app" target="_blank">
       <img src="https://img.shields.io/badge/Portfólio_Oficial-mayckondev.vercel.app-dc2626?style=for-the-badge&logo=vercel&logoColor=white" />
@@ -21,7 +11,7 @@
       <img src="https://img.shields.io/badge/LinkedIn-Mayckon_Duarte-18181b?style=for-the-badge&logo=linkedin&logoColor=dc2626" />
     </a>
     <a href="mailto:mayckonkennedy877@gmail.com">
-      <img src="https://img.shields.io/badge/E--mail-Contato-18181b?style=for-the-badge&logo=gmail&logoColor=dc2626" />
+      <img src="https://img.shields.io/badge/E--mail-mayckonkennedy877%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=dc2626" />
     </a>
   </p>
 </div>
@@ -33,7 +23,7 @@
 Desenvolvedor **Backend & Full-Stack em formação**, focado em criar aplicações robustas, APIs eficientes e arquiteturas limpas. Apaixonado por resolver problemas complexos e entregar sistemas web completos — do banco de dados à interface final.
 
 - 🔭 Atualmente desenvolvendo sistemas de **agendamento** e **plataformas e-commerce**.
-- 🚀 Experiência com **Python (FastAPI)**, **Node.js (Express)**, **TypeScript** e **Docker**.
+- 🚀 Experiência com **Python (FastAPI)**, **Node.js (Express)**, **React**, **TypeScript** e **Docker**.
 - 🧩 Integrações com **Mercado Pago**, **Cloudflare R2**, **Web Push (VAPID)** e serviços de e-mail.
 - 🎓 Estudante de **Engenharia de Software**.
 - 🧪 Prática de testes automatizados (`pytest`, `Jest`) e deploy com Docker/Vercel.
