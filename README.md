@@ -6,7 +6,7 @@
   <br />
 
   <a href="https://mayckondev.vercel.app" target="_blank">
-    <img src="https://mayckondev.vercel.app/assets/perfil-site-CD1XGdyT.jpg" width="140" height="140" alt="Mayckon Duarte" />
+    <img src="https://mayckondev.vercel.app/assets/perfil-site-CD1XGdyT.jpg" width="135" height="135" alt="Mayckon Duarte" />
   </a>
 
   <br /><br />
@@ -226,20 +226,6 @@ Desenvolvedor **Backend & Full-Stack em formação**, focado em criar aplicaçõ
     </td>
   </tr>
 </table>
-
-<br />
-
----
-
-### 📊 Estatísticas no GitHub
-
-<br />
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=duartexwz&show_icons=true&bg_color=18181b&title_color=dc2626&icon_color=dc2626&text_color=f5f5f5&border_color=27272a&hide_rank=false" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duartexwz&layout=compact&bg_color=18181b&title_color=dc2626&text_color=f5f5f5&border_color=27272a" />
-</div>
 
 <br />
 
