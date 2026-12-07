@@ -1,6 +1,30 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=dc2626&height=160&section=header&text=Olá,%20Mundo!%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+  <!-- Banner Ondulado nas cores do site (Vermelho vibrante #dc2626 -> #991b1b) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:991b1b,50:dc2626,100:ef4444&height=200&section=header&text=Mayckon%20Duarte&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DESENVOLVEDOR%20FULL%20STACK&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+
+  <!-- Sua foto de perfil puxada do repositório/site (ajuste o caminho se a pasta assets estiver na raiz) -->
+  <a href="https://mayckondev.vercel.app" target="_blank">
+    <img src="https://github.com/duartexwz/duartexwz/raw/main/perfil-site.jpg" width="130" height="130" alt="Mayckon Duarte" style="border-radius: 50%;" />
+  </a>
+
+  <h3>Modernidade por fora, eficiência por dentro 🚀</h3>
+  <p>
+    Foco na experiência do usuário, sistemas seguros e performance — transformando processos manuais em sistemas que rodam sozinhos.
+  </p>
+
+  <!-- Badges combinando com a paleta Vermelho (#dc2626), Escuro (#18181b) e Branco -->
+  <p>
+    <a href="https://mayckondev.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/Portfólio-mayckondev.vercel.app-dc2626?style=for-the-badge&logo=vercel&logoColor=white" />
+    </a>
+    <img src="https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=dc2626" />
+    <img src="https://img.shields.io/badge/FastAPI-18181b?style=for-the-badge&logo=fastapi&logoColor=dc2626" />
+    <img src="https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=dc2626" />
+    <img src="https://img.shields.io/badge/Node.js-18181b?style=for-the-badge&logo=nodedotjs&logoColor=dc2626" />
+    <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=for-the-badge&logo=postgresql&logoColor=dc2626" />
+  </p>
 </div>
+
 
 
 ### 💻 Sobre Mim
