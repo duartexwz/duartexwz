@@ -40,11 +40,23 @@
 
 Desenvolvedor **Backend & Full-Stack em formação**, focado em criar aplicações robustas, APIs eficientes e arquiteturas limpas. Apaixonado por resolver problemas complexos e entregar sistemas web completos — do banco de dados à interface final.
 
-- 🔭 Atualmente desenvolvendo sistemas de **agendamento** e **plataformas e-commerce**.
-- 🚀 Experiência com **Python (FastAPI)**, **Node.js (Express)**, **React**, **TypeScript** e **Docker**.
-- 🧩 Integrações com **Mercado Pago**, **Cloudflare R2**, **Web Push (VAPID)** e serviços de e-mail.
-- 🎓 Estudante de **Engenharia de Software**.
-- 🧪 Prática de testes automatizados (`pytest`, `Jest`) e deploy com Docker/Vercel.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>⚡ O que eu construo</b><br /><br />
+      • <b>Sistemas Web Sob Medida:</b> agendamentos, reservas, painéis administrativos e e-commerces completos.<br />
+      • <b>APIs & Integrações:</b> gateways de pagamento (Mercado Pago), armazenamento em nuvem (Cloudflare R2) e notificações Web Push (VAPID).<br />
+      • <b>Qualidade & Deploy:</b> testes automatizados (<code>pytest</code>, <code>Jest</code>) e containers Docker/Nginx.
+    </td>
+    <td width="50%" valign="top">
+      <b>📌 Informações Rápidas</b><br /><br />
+      • 📍 <b>Localização:</b> Brasília, Brasil<br />
+      • 🎓 <b>Formação:</b> Engenharia de Software<br />
+      • 💼 <b>Status:</b> Aberto a novos projetos<br />
+      • 🌐 <b>Portfólio:</b> <a href="https://mayckondev.vercel.app">mayckondev.vercel.app</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -71,58 +83,154 @@ Desenvolvedor **Backend & Full-Stack em formação**, focado em criar aplicaçõ
 
 ### 🚀 Projetos em Destaque
 
-#### 💅 [Ana Clara Nails — Sistema de Agendamento Online](https://github.com/duartexwz/anaclara-nails)
-Sistema completo de agendamento para nail designer: catálogo de modelos, reserva de horário com pagamento do **sinal (50%) via Mercado Pago**, painel administrativo (agenda, clientes, mensagens, equipe) e notificações (Web Push + e-mail).
+<table>
+  <!-- LINHA 1 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💅 Ana Clara Nails — Agendamento Online</h4>
+      <p>Sistema completo para nail designer: catálogo, reserva com pagamento do <b>sinal (50%) via Mercado Pago</b>, painel administrativo e notificações.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_19-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Cloudflare_R2-18181b?style=flat-square" />
+      </p>
+      <ul>
+        <li>Checkout Bricks (Pix/cartão) + webhook HMAC-SHA256</li>
+        <li>243 testes <code>pytest</code> + Web Push & e-mail</li>
+      </ul>
+      <a href="https://github.com/duartexwz/anaclara-nails">
+        <img src="https://img.shields.io/badge/Ver_Repositório-dc2626?style=flat-square&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📅 Reservas Institucionais — COFFITO</h4>
+      <p>Aplicação para solicitação, análise e acompanhamento de reservas de espaços institucionais, com fluxo público e painel administrativo.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/React-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-18181b?style=flat-square" />
+      </p>
+      <ul>
+        <li>Autenticação por cookie <code>HttpOnly</code> + CSRF</li>
+        <li>Agenda pública com FullCalendar e Mailpit</li>
+      </ul>
+      <a href="https://github.com/CoffitoProjects/agendamento-coffito">
+        <img src="https://img.shields.io/badge/Ver_Repositório-dc2626?style=flat-square&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
 
-- **Stack:** React 19 + TanStack Start/Router · FastAPI + PostgreSQL (`asyncpg`) · Docker/Nginx · Vercel
-- **Destaques:** Checkout Bricks (Pix/cartão), webhook com validação HMAC-SHA256, upload de fotos no Cloudflare R2, 243 testes `pytest` (sem banco)
-- **Rotas:** cliente (`/catalogo`, `/agendamento`, `/meus-agendamentos`) e admin (`/admin/*`)
+  <!-- LINHA 2 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛒 JP Croco — Loja Online (E-commerce)</h4>
+      <p>Plataforma completa com catálogo, carrinho, pedidos, pagamento via Mercado Pago, cálculo de frete (Correios), rastreio e painel admin.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Nginx-18181b?style=flat-square" />
+      </p>
+      <ul>
+        <li>Push notifications (VAPID) e upload de imagens</li>
+        <li>Recuperação de senha por e-mail e frete integrado</li>
+      </ul>
+      <a href="https://github.com/duartexwz/loja-online">
+        <img src="https://img.shields.io/badge/Ver_Repositório-dc2626?style=flat-square&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🩺 Agendamento Saúde Ocupacional</h4>
+      <p>Sistema de agendamento de sessões de fisioterapia e terapia ocupacional com painel administrativo e página pública.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Express-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Vanilla_JS-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-18181b?style=flat-square" />
+      </p>
+      <ul>
+        <li>Regras dinâmicas de vagas e controle de lotação</li>
+        <li>Testes automatizados com Jest + Supertest</li>
+      </ul>
+      <a href="https://github.com/duartexwz/agendamento-fisioterapia-coffito">
+        <img src="https://img.shields.io/badge/Ver_Repositório-dc2626?style=flat-square&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
 
-#### 📅 [Sistema de Reservas Institucionais — COFFITO](https://github.com/CoffitoProjects/agendamento-coffito)
-Aplicação para solicitação, análise e acompanhamento de reservas de espaços institucionais do COFFITO, com fluxo público (sem login) e fluxo interno (painel, agenda, administração).
+  <!-- LINHA 3 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 Landing Page + Painel Admin — mayckon.dev</h4>
+      <p>Landing page de alta conversão para serviços digitais com formulário de orçamento e painel administrativo para edição de conteúdo.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_18-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Vercel-18181b?style=flat-square" />
+      </p>
+      <ul>
+        <li>Uploads no Cloudflare R2 / Vercel Blob</li>
+        <li>7 tabelas com migrations idempotentes + <code>pytest</code></li>
+      </ul>
+      <a href="https://github.com/duartexwz/landingpage">
+        <img src="https://img.shields.io/badge/Ver_Repositório-dc2626?style=flat-square&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>👨‍💻 Portfólio Pessoal 2.0 & Estudos Web</h4>
+      <p>Versão anterior do portfólio com animações GSAP e repositório de exercícios práticos de JavaScript, DOM e POO.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/CSS3-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/GSAP-18181b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-18181b?style=flat-square" />
+      </p>
+      <ul>
+        <li>Carrossel interativo + orçamento via WhatsApp</li>
+        <li>Projetos práticos e fundamentos de Front-end</li>
+      </ul>
+      <a href="https://github.com/duartexwz/portifolio-2.0">
+        <img src="https://img.shields.io/badge/Portfólio_2.0-dc2626?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <a href="https://github.com/duartexwz/curso-dev-web">
+        <img src="https://img.shields.io/badge/Curso_Dev_Web-18181b?style=flat-square&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-- **Stack:** FastAPI + PostgreSQL · React (Vite, JS) + Bootstrap 5 + FullCalendar · Docker
-- **Destaques:** autenticação por cookie `HttpOnly` + CSRF, agenda pública para monitores, Mailpit para testes de e-mail, sidebar recolhível no padrão GPLI
+---
 
-#### 🩺 [Agendamento Saúde Ocupacional (Fisioterapia/TO)](https://github.com/duartexwz/agendamento-fisioterapia-coffito)
-Sistema de agendamento de sessões de fisioterapia/terapia ocupacional com painel administrativo e página pública.
+### 📊 Estatísticas no GitHub
 
-- **Stack:** Node.js + Express · Frontend em HTML/CSS/JS puro (sem build) · Persistência em JSON · Docker
-- **Destaques:** regras de vagas/lotado, testes automatizados com Jest + Supertest, volume nomeado para persistência no Docker
-
-#### 🛒 [JP Croco — Loja Online (E-commerce)](https://github.com/duartexwz/loja-online)
-Plataforma de e-commerce completa com catálogo, carrinho, pedidos, pagamento via Mercado Pago, cálculo de frete (Correios), rastreio e painel administrativo.
-
-- **Stack:** FastAPI + PostgreSQL · Frontend HTML/CSS/JS · Docker + Nginx
-- **Destaques:** push notifications (VAPID), upload de imagens, recuperação de senha por e-mail, frete e rastreio integrados
-
-#### 🌐 [Landing Page + Painel Admin — mayckon.dev](https://github.com/duartexwz/landingpage)
-Landing page de alta conversão para serviços (APIs, Landing Pages, Web Apps e Automações), com formulário de orçamento e painel administrativo para edição de conteúdo.
-
-- **Stack:** React 18 + Vite · FastAPI + PostgreSQL · Vercel (front estático + função Python)
-- **Destaques:** uploads no Cloudflare R2/Vercel Blob, cache de borda, 7 tabelas com migrations idempotentes, testes `pytest`
-
-#### 👨‍💻 [Portfólio Pessoal 2.0](https://github.com/duartexwz/portifolio-2.0)
-Portfólio pessoal com animações (GSAP + ScrollTrigger, `particles.js`), carrossel de projetos com detalhes expansíveis e formulário de orçamento via WhatsApp.
-
-- **Stack:** HTML5/CSS3/JS (ES Modules) · Nginx (Alpine) · Docker
-- **Destaques:** tema escuro, layout responsivo, otimizado para deploy em container
-
-#### 📚 [Curso Dev Web (estudos)](https://github.com/duartexwz/curso-dev-web)
-Repositório de estudos e exercícios de desenvolvimento web (JavaScript, DOM, eventos, POO, arrays) e pequenos projetos práticos (ex.: página estilo Instagram).
-
-- **Stack:** HTML/CSS/JavaScript
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=duartexwz&show_icons=true&bg_color=18181b&title_color=dc2626&icon_color=dc2626&text_color=f5f5f5&border_color=27272a&hide_rank=false" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duartexwz&layout=compact&bg_color=18181b&title_color=dc2626&text_color=f5f5f5&border_color=27272a" />
+</div>
 
 ---
 
 ### 📫 Contato
 
-- **Site Oficial:** [mayckondev.vercel.app](https://mayckondev.vercel.app)
-- **LinkedIn:** [Mayckon Kennedy Santos Carvalho Duarte](https://www.linkedin.com/in/mayckon-dev/)
-- **E-mail:** mayckonkennedy877@gmail.com
-- **GitHub:** [@duartexwz](https://github.com/duartexwz)
+<div align="center">
+  <a href="https://mayckondev.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Site_Oficial-mayckondev.vercel.app-dc2626?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mayckon-dev/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Mayckon_Duarte-18181b?style=for-the-badge&logo=linkedin&logoColor=dc2626" />
+  </a>
+  <a href="mailto:mayckonkennedy877@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-mayckonkennedy877%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=dc2626" />
+  </a>
+  <a href="https://github.com/duartexwz" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-@duartexwz-18181b?style=for-the-badge&logo=github&logoColor=dc2626" />
+  </a>
+</div>
 
----
+<br />
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:991b1b,50:dc2626,100:ef4444&height=110&section=footer&text=Sempre%20aberto%20a%20aprender,%20colaborar%20e%20construir%20sistemas%20completos%20🚀&fontSize=15&fontColor=ffffff&fontAlignY=65" width="100%" />
