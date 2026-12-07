@@ -195,9 +195,6 @@ Desenvolvedor **Backend & Full-Stack em formação**, focado em criar aplicaçõ
       <a href="https://github.com/duartexwz/portifolio-2.0">
         <img src="https://img.shields.io/badge/Portfólio_2.0-dc2626?style=flat-square&logo=github&logoColor=white" />
       </a>
-      <a href="https://github.com/duartexwz/curso-dev-web">
-        <img src="https://img.shields.io/badge/Curso_Dev_Web-18181b?style=flat-square&logo=github&logoColor=white" />
-      </a>
     </td>
   </tr>
 </table>
