@@ -1,7 +1,8 @@
 <div align="center">
   <a href="https://mayckondev.vercel.app" target="_blank">
-    <img src="./hero.svg" width="100%" alt="Mayckon Duarte - Desenvolvedor Full-Stack" />
+    <img src="https://raw.githubusercontent.com/duartexwz/duartexwz/main/hero.svg" width="100%" alt="Mayckon Duarte - Desenvolvedor Full-Stack" />
   </a>
+
 
   <p>
     <a href="https://mayckondev.vercel.app" target="_blank">
