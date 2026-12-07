@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6,8&height=160&section=header&text=Olá,%20Mundo!%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=dc2626&height=160&section=header&text=Olá,%20Mundo!%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </div>
+
 
 ### 💻 Sobre Mim
 
